@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" role="img">
+<rect width="820" height="360" fill="#f3ead8"/>
+<text x="36" y="44" font-family="Georgia,serif" font-size="24" fill="#3a2e22">ARA 616 — fitas por gaveta (demo fictícia)</text>
+<text x="36" y="70" font-family="monospace" font-size="13" fill="#6b5a44">17 mensagens · 16 únicas · 1 duplicada(s) · 2 mídia · 1 link(s)</text>
+<rect x="36" y="96" width="150" height="30" rx="4" fill="#e7dcc3" stroke="#8a7554"/>
+<text x="48" y="116" font-family="monospace" font-size="14" fill="#3a2e22">Marina</text>
+<rect x="200" y="96" width="420" height="30" rx="4" fill="#b5533c"/>
+<text x="630" y="116" font-family="monospace" font-size="15" fill="#3a2e22">6</text>
+<rect x="36" y="140" width="150" height="30" rx="4" fill="#e7dcc3" stroke="#8a7554"/>
+<text x="48" y="160" font-family="monospace" font-size="14" fill="#3a2e22">Lúcia</text>
+<rect x="200" y="140" width="350" height="30" rx="4" fill="#2e6f6a"/>
+<text x="560" y="160" font-family="monospace" font-size="15" fill="#3a2e22">5</text>
+<rect x="36" y="184" width="150" height="30" rx="4" fill="#e7dcc3" stroke="#8a7554"/>
+<text x="48" y="204" font-family="monospace" font-size="14" fill="#3a2e22">Rafael</text>
+<rect x="200" y="184" width="350" height="30" rx="4" fill="#c99a2e"/>
+<text x="560" y="204" font-family="monospace" font-size="15" fill="#3a2e22">5</text>
+<rect x="36" y="228" width="150" height="30" rx="4" fill="#e7dcc3" stroke="#8a7554"/>
+<text x="48" y="248" font-family="monospace" font-size="14" fill="#3a2e22">Sistema</text>
+<rect x="200" y="228" width="70" height="30" rx="4" fill="#5b5ea6"/>
+<text x="280" y="248" font-family="monospace" font-size="15" fill="#3a2e22">1</text>
+<text x="36" y="300" font-family="monospace" font-size="12" fill="#6b5a44">por hora:</text>
+<rect x="344" y="294" width="18" height="36" fill="#2e6f6a"/>
+<text x="344" y="344" font-family="monospace" font-size="10" fill="#3a2e22">08</text>
+<rect x="372" y="222" width="18" height="108" fill="#2e6f6a"/>
+<text x="372" y="344" font-family="monospace" font-size="10" fill="#3a2e22">09</text>
+<rect x="456" y="294" width="18" height="36" fill="#2e6f6a"/>
+<text x="456" y="344" font-family="monospace" font-size="10" fill="#3a2e22">12</text>
+<rect x="624" y="306" width="18" height="24" fill="#2e6f6a"/>
+<text x="624" y="344" font-family="monospace" font-size="10" fill="#3a2e22">18</text>
+</svg>
