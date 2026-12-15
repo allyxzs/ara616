@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lançador do ARA 616: compila (só stdlib Go) na primeira vez e executa.
+set -e
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$DIR/bin/.ara616-bin"
+if [ ! -x "$BIN" ] || [ "$DIR/main.go" -nt "$BIN" ] || [ "$DIR/core.go" -nt "$BIN" ]; then
+  (cd "$DIR" && go build -o "$BIN" .)
+fi
+exec "$BIN" "$@"
