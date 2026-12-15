@@ -1,0 +1,18 @@
+[14/12/2026 09:02] Mensagens e ligações são protegidas com criptografia de ponta a ponta.
+[14/12/2026 09:03] Marina: Bom dia! Alguém guardou a ata da reunião de ontem?
+[14/12/2026 09:04] Rafael: Guardei sim. Está na pasta do projeto, junto do orçamento revisado.
+14/12/2026 09:05 - Lúcia: Perfeito. O orçamento novo ficou em R$ 4.250, certo?
+14/12/2026 09:06 - Rafael: Isso. Baixou porque cortamos a impressão colorida.
+[14/12/2026 09:07] Marina: <Mídia oculta>
+[14/12/2026 09:08] Marina: Mandei a foto do quadro branco aí em cima.
+[14/12/2026 09:10] Lúcia: Vou arquivar a ata e o orçamento na gaveta de dezembro.
+[14/12/2026 09:10] Lúcia: Vou arquivar a ata e o orçamento na gaveta de dezembro.
+[14/12/2026 18:20] Rafael: Link do mapa do encontro: https://exemplo.invalid/mapa
+[14/12/2026 18:22] Marina: Chego às 19h. Levo o caderno de atas impresso
+e também as etiquetas novas para as fitas.
+[15/12/2026 08:15] Lúcia: Café da manhã da equipe confirmado para sexta.
+[15/12/2026 08:16] Rafael: Levo o café e o bolo de cenoura.
+[15/12/2026 08:17] Marina: Eu levo as xícaras e a lista de presença.
+[15/12/2026 12:30] Rafael: A reunião de sexta mudou para a sala 3.
+[15/12/2026 12:31] Lúcia: Anotado na ata. Obrigada pelo aviso!
+[15/12/2026 12:32] Marina: documento omitido
